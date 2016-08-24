@@ -28,40 +28,36 @@
 
 ## Test the camera with coriander
   - Install a software called coriander
-<code>yum install coriander</code>
+    yum install coriander
   - Start coriander from a terminal and look if you can display a video from the camera. If you can't get the camera to play a video at this point, things are very unlikely to work at a further stage as the tracking software is using the same library to interact with camera.
 Here is a link: http://damien.douxchamps.net/ieee1394/coriander/
 
 
 ## Download some libraries for positrack 
-<code>
-yum install gtk2-devel
-yum install gstreamer1-devel
-yum install gstreamer1-plugins-base-devel
-yum install libdc1394-devel
-yum install comedilib-devel
-</code>
+
+    yum install gtk2-devel
+    yum install gstreamer1-devel
+    yum install gstreamer1-plugins-base-devel
+    yum install libdc1394-devel
+    yum install comedilib-devel
 
 ## Download positrack
  - Go to the online positrack repository and clone it into your home directory. 
-<code>
-cd ~
-mkdir repo
-cd repo
-git clone https://github.com/kevin-allen/positrack.git
-cd positrack
-autoreconf
-./configure
-make
-su
-make install
-</code>
+
+    cd ~
+    mkdir repo
+    cd repo
+    git clone https://github.com/kevin-allen/positrack.git
+    cd positrack
+    autoreconf
+    ./configure
+    make
+    su
+    make install
 
 If autoreconf fails, just look at the error message and do what it says. If it says that it is missing some files, just type:
 
-<code>
-automake --add-missing
-</code>
+    automake --add-missing
 
 ## Create a positrack.config file 
 The normal setting of positrack are stored in a file called positrack.config in your home directory. To be able to run positrack, this file needs to be first created. Each line of the file control different features of positrack. Here is the list of feature followed by their possible values
@@ -75,16 +71,15 @@ The normal setting of positrack are stored in a file called positrack.config in 
   - pulse_distance: ON OFF
 
 Here is an example of file to track 3 leds (red, green, blue) that uses comedi to sychronize to the recording system
-<code>
-FIREWIRE_COLOR
-RED_GREEN_BLUE_SPOTS
-COMEDI
-ON
-ONLY_USED_SPOTS
-ONE_BLACK_DOT
-OFF
-OFF
-</code>
+
+    FIREWIRE_COLOR
+    RED_GREEN_BLUE_SPOTS
+    COMEDI
+    ON
+    ONLY_USED_SPOTS
+    ONE_BLACK_DOT
+    OFF
+    OFF
 
 ## Start positrack
 
@@ -104,17 +99,16 @@ When the synchronization is set to on in the ~/positrack.conf file, the tracking
 
 ## Common problems
   * If the video is not working, make sure that you have the correct permission for the file /dev/fw0 and /dev/fw1.
-<code>
-chown kevin /dev/fw0
-chown kevin /dev/fw1
-</code>
+
+    chown kevin /dev/fw0
+    chown kevin /dev/fw1
 
   * If using a comedi supported card for the synchronization with the recording system, make sure that you have the correct permission for the file /dev/comedi0. You can try this. 
-<code>
-su 
-chown kevin /dev/comedi0
-chmod u+rw /dev/comedi0
-</code>
+
+    su 
+    chown kevin /dev/comedi0
+    chmod u+rw /dev/comedi0
+
 
   * If the synchronization signal is not observed, make sure that the calbe connected to the National Instruments card is in the correct port of the card (channels 0-15).
 
