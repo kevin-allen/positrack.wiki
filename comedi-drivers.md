@@ -20,36 +20,27 @@ Restart your computer. If a supported card is installed in the computer, files l
 
 ## Install comedilib
 
-<code>
-yum install comedilib-devel
-</code>
-
+    yum install comedilib-devel
 
 ##Set the permission on /dev/comedi0
 
 You might want to have permission to write and read on the files /dev/comedi0 and /dev/comedi1. This will allow you to run kacq as a normal user.
 
-<code>
-su
-touch /etc/rc.d/rc.local
-chmod ugo+x /etc/rc.d/rc.local 
-</code>
+    su
+    touch /etc/rc.d/rc.local
+    chmod ugo+x /etc/rc.d/rc.local 
 
 Use emacs to add #!/bin/sh at the top of /etc/rc.d/rc.local and hit enter. Save the file 
-<code>
-emacs /etc/rc.d/rc.local
-</code>
 
+    emacs /etc/rc.d/rc.local
 
 Then, do the following and replace user_name and group_name by valid user name and group name.
-<code>
-echo "chown user_name /dev/comedi0; chgrp group_name /dev/comedi0" >> /etc/rc.d/rc.local
-</code>
+
+    echo "chown user_name /dev/comedi0; chgrp group_name /dev/comedi0" >> /etc/rc.d/rc.local
+
 
 ## Test that it works
 
 Restart your computer and you should see the /dev/comedi0 file with the right permission.
 
-<code>
-ls -l /dev/comedi0
-</code>
+    ls -l /dev/comedi0
