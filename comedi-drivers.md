@@ -2,24 +2,19 @@
 
 
 ## Make sure you are running the kernel on which you want to add the drivers
-<code>
-uname -a
-</code>
+    uname -a
 
 If you want a different kernel, you have to reboot the computer and select the appropriate kernel with grub2.
 
 ## Download the source code and build the drivers
-<code>
-git clone git://comedi.org/git/comedi/comedi.git
-cd comedi
-./autogen.sh
-./configure
-make
-su 
-make install
-depmod -a
-exit
-</code>
+    git clone git://comedi.org/git/comedi/comedi.git
+    cd comedi
+    ./autogen.sh
+    ./configure
+    make
+    su 
+    make install
+    depmod -a
     
 Restart your computer. If a supported card is installed in the computer, files like /dev/comedi0 should be created.
 
