@@ -1,7 +1,7 @@
 # positrack
 
 ## Material
-  - Computer with PCI and PCIe ports. You will need to set up the computer by following these 3 sets of instructions: [[newcomputer| set up new computer]] -- [[build_kernel | build a new kernel]] -- [[comedi_drivers|comedi drivers]]
+  - Computer with PCI and PCIe ports. You will need to set up the computer by following these 2 sets of instructions: [[build_kernel | build a new kernel]] -- [[comedi_drivers|comedi drivers]]
   - Firewire 800 card that connects to PCIe port [Conrad 972130-62](http://www.conrad.de/ce/de/product/972130/3-Port-FireWire-400800-PCI-Express-Karte?ref=searchDetail) 60.99 Euro
   - Camera and lens 
     - For infrared tracking, all ordered from [Imaging source](http://www.theimagingsource.com/en_US/).
