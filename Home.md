@@ -13,8 +13,8 @@
       - Ricoh 6 mm 1:1.4 C 1/2" M30.5 lens (H614-MQ(KP)), order from Imaging source, 159 Euro
   - Firewire 800 Camera cable 3 meter [Conrad 1082553-62](http://www.conrad.de/ce/de/product/1082553/FireWire-Anschlusskabel-1x-Firewire-800-Stecker-9pol-1x-Firewire-800-Stecker-9pol-3-m-Transparent-Delock?ref=searchDetail) 16.29 Euro
   - [National Instrument card NI PCI-6259](http://sine.ni.com/nips/cds/view/p/lang/de/nid/14128) that connects to the PCI port of the computer. 1,820 Euro
-  - [National Instrument SHC68-EPM shielded cable 2 meter](http://sine.ni.com/nips/cds/view/p/lang/de/nid/201628) 159 Euro
-  - [National Instrument NI SCB-68A interface](http://sine.ni.com/nips/cds/view/p/lang/de/nid/210777)
+  - [National Instrument SHC68-EPM shielded cable 2 meter](http://sine.ni.com/nips/cds/view/p/lang/de/nid/201628). 159 Euro
+  - [National Instrument NI SCB-68A interface](http://sine.ni.com/nips/cds/view/p/lang/de/nid/210777). 370 Euro
 
 ## Install the hardware
   - Shutdown your computer, unplug all the cables including the power cable from the computer.
