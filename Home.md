@@ -42,8 +42,6 @@ Here is a link: http://damien.douxchamps.net/ieee1394/coriander/
     yum install comedilib-devel
 
 ## Download positrack
- - Go to the online positrack repository and clone it into your home directory. 
-
     cd ~
     mkdir repo
     cd repo
