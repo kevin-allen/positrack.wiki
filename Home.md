@@ -92,7 +92,7 @@ positrack was develop to track bright LEDs on a very dark background. You might 
 
 ### LED array for tracking
 
-positrack is tracking small led arrays. It can track a single bright LED, an array with a large and small bright LEDs or an array containing a red, blue and green array. See the dedicated [[led_arrays_tracking |LED array page]].
+positrack is tracking small led arrays. It can track a single bright LED, an array with a large and small bright LEDs or an array containing a red, blue and green array.
 
 ### Testing if synchronization work
 When the synchronization is set to on in the ~/positrack.conf file, the tracking system will generate a ttl pulse for each frame processed by positrack. The voltage goes up when the frame is obtained from the camera buffer and it goes down when the tracking is completed. The signal comes out of the analog input 0 (AO0) of the BNC-2090A BNC. To see this pulse, simply connect AO0 to an oscilloscope. You should see a pulse. The frequency of this pulse should reflect the sampling rate of the camera.
