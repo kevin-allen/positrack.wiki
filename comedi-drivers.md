@@ -10,7 +10,6 @@ If you want a different kernel, you have to reboot the computer and select the a
 
 ## Download the source code and build the drivers
 <code>
-
 git clone git://comedi.org/git/comedi/comedi.git
 cd comedi
 ./autogen.sh
