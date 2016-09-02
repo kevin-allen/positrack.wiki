@@ -29,6 +29,8 @@
 ## Test the camera with coriander
   - Install a software called coriander
     yum install coriander
+or 
+    sudo apt-get install coriander
   - Start coriander from a terminal and look if you can display a video from the camera. If you can't get the camera to play a video at this point, things are very unlikely to work at a further stage as the tracking software is using the same library to interact with camera.
 Here is a link: http://damien.douxchamps.net/ieee1394/coriander/
 
