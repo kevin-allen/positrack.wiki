@@ -37,7 +37,10 @@ Here is a link: http://damien.douxchamps.net/ieee1394/coriander/
     yum install gstreamer1-devel
     yum install gstreamer1-plugins-base-devel
     yum install libdc1394-devel
-    yum install comedilib-devel
+or
+    sudo apt-get install libgtk2.0-dev
+    sudo apt-get install gstreamer1.0*
+    sudo apt-get install libdc1394-22-dev
 
 ## Download positrack
     cd ~
