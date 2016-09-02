@@ -18,12 +18,9 @@
 ## Install the hardware
   - Shutdown your computer, unplug all the cables including the power cable from the computer.
   - Put a firewire card into PCIe slot. 
-  - Put the National instrument card into the PCI slot.
+  - Put the parallel port into the PCI or PCIe slot.
   - Close the computer casing and boot it up.
   - Connect the camera to the firewire card.
-  - Connect the SHC68-EPM cable to the NI PCI-6259 card. Make sure you select the output for channels 0-16.
-  - Fix the BNC-2090A BNC interface to a computer rack where the setup will be located.
-  - Connect the SHC68-EPM cable at the back of the BNC-2090A BNC interface.
 
 ## Test the camera with coriander
   - Install a software called coriander
