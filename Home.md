@@ -31,13 +31,14 @@ or
 Here is a link: http://damien.douxchamps.net/ieee1394/coriander/
 
 
-## Download some libraries for positrack 
+## Download some libraries for positrack on Fedora 
 
     yum install gtk2-devel
     yum install gstreamer1-devel
     yum install gstreamer1-plugins-base-devel
     yum install libdc1394-devel
-or
+## Download some libraries for positrack on Ubuntu
+
     sudo apt-get install libgtk2.0-dev
     sudo apt-get install gstreamer1.0*
     sudo apt-get install libdc1394-22-dev
