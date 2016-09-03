@@ -66,43 +66,41 @@ If autoreconf fails, just look at the error message and do what it says. If it s
 
     automake --add-missing
 
-## Create a positrack.config file 
-The normal setting of positrack are stored in a file called positrack.config in your home directory. To be able to run positrack, this file needs to be first created. Each line of the file control different features of positrack. Here is the list of feature followed by their possible values
+## Create a positrack.config file
+The normal setting of positrack are stored in a file called positrack.config in the home directory of the user. This file is needed to start positrack. Each line of the file control one feature of positrack. Here is the list of features followed by their possible values
   - camera source: FIREWIRE_COLOR FIREWIRE_BACK_WHITE
   - tracking mode: ONE_WHITE_SPOT TWO_WHITE_SPOTS RED_GREEN_BLUE_SPOTS
-  - synchronization mode: NONE COMEDI
+  - synchronization mode: NONE PARALLEL_PORT
   - playback mode: ON OFF
   - draw spots mode: NO ALL ONLY_USED_SPOTS
   - draw object mode: ONE_BLACK_DOT NO_DOT
   - pulse_valid_position: ON OFF
-  - pulse_distance: ON OFF
 
-Here is an example of file to track 3 leds (red, green, blue) that uses comedi to sychronize to the recording system
+A default positrack.config file is located in the directory `~/repo/positract/data/`. You can use this one by copying it to your home directory
 
-    FIREWIRE_COLOR
-    RED_GREEN_BLUE_SPOTS
-    COMEDI
-    ON
-    ONLY_USED_SPOTS
-    ONE_BLACK_DOT
-    OFF
-    OFF
+    cp ~/repo/positrack/data/positrack.config ~/
 
 ## Start positrack
 
-To start positrack, open a terminal and type <code> positrack </code>
-If something goes wrong, the error are printed in the terminal so look there if the program does not work properly. You should be able to see the video just by clicking on the video/start button from the menu.
+To start positrack, open a terminal and type `positrack`
+If something goes wrong, the error messages are printed in the terminal so look there if the program does not work properly. positrack is controlled via the menu at the top.
 
 ## Best conditions for tracking
 
-positrack was develop to track bright LEDs on a very dark background. You might have to dim the light to do so or change the shutter speed of the camera. Tracking LEDs in a bright background will not work at the moment.
+positrack was developed to track bright LEDs on a very dark background. You might have to dim the room light to do so or change the shutter speed of the camera. You can modify some settings of the camera with `coriander`. The best is to have a black background.
 
-### LED array for tracking
+## LED array for tracking
 
 positrack is tracking small led arrays. It can track a single bright LED, an array with a large and small bright LEDs or an array containing a red, blue and green array.
 
-### Testing if synchronization work
-When the synchronization is set to on in the ~/positrack.conf file, the tracking system will generate a ttl pulse for each frame processed by positrack. The voltage goes up when the frame is obtained from the camera buffer and it goes down when the tracking is completed. The signal comes out of the analog input 0 (AO0) of the BNC-2090A BNC. To see this pulse, simply connect AO0 to an oscilloscope. You should see a pulse. The frequency of this pulse should reflect the sampling rate of the camera.
+## Synchronization with electrophysiological recordings
+When the synchronization is set to PARALLEL_PORT in the ~/positrack.conf file, the tracking system will generate a ttl pulse for each frame processed by positrack. The voltage goes up when the frame is obtained from the camera buffer and it goes down when the tracking is completed. The signal is sent to D0 (pin 2) of the parallel port. You can use pin 25 as ground.
+
+To test this, simply connect pin 2 and 25 to an oscilloscope and start tracking with positrack. You should see ttl pulses.
+
+When positrack is used with the Intan Evaluation Board, you can sent the ttl pulse to the digital input 0 of the board. Make sure the ttl pulses varies from 0 to 3.3 V.
+
+## 
 
 ## Common problems
   * If the video is not working, make sure that you have the correct permission for the file /dev/fw0 and /dev/fw1.
