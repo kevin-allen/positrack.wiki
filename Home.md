@@ -128,6 +128,21 @@ TWO_WHITE_SPOTS
 
 RED_GREEN_BLUE_SPOTS
 
+1. Time from beginning of tracking process
+1. Frame number
+1. x position
+1. y position
+1. Head direction
+1. Number of spots detected
+1. Number of pixels in red spot
+1. Mean x of red spot
+1. Mean y of red spot
+1. Number of pixels in green spot
+1. Mean x of green spot
+1. Mean y of green spot
+1. Number of pixels in blue spot
+1. Mean x of blue spot
+1. Mean y of blue spot
 
 
 ## Common problems
