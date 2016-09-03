@@ -100,7 +100,12 @@ To test this, simply connect pin 2 and 25 to an oscilloscope and start tracking 
 
 When positrack is used with the Intan Evaluation Board, you can sent the ttl pulse to the digital input 0 of the board. Make sure the ttl pulses varies from 0 to 3.3 V.
 
-## 
+## Output file
+
+When you track, a positrack file is generated. This is a simple text file in which each line correspond the a video frame. The variable saved depends on the type of tracking you are using. Here is the format for the 3 types of tracking.
+
+___
+
 
 ## Common problems
   * If the video is not working, make sure that you have the correct permission for the file /dev/fw0 and /dev/fw1.
