@@ -105,16 +105,12 @@ When positrack is used with the Intan Evaluation Board, you can sent the ttl pul
 ## Common problems
   * If the video is not working, make sure that you have the correct permission for the file /dev/fw0 and /dev/fw1.
 
-    chown kevin /dev/fw0
-    chown kevin /dev/fw1
+    chown username /dev/fw0
+    chown username /dev/fw1
 
-  * If using a comedi supported card for the synchronization with the recording system, make sure that you have the correct permission for the file /dev/comedi0. You can try this. 
+  * If the using the parallel port for synchronization, make sure that you have the correct permission for the file /dev/parport0. You can try this. 
 
-    su 
-    chown kevin /dev/comedi0
-    chmod u+rw /dev/comedi0
+    chown username /dev/parport0
 
-
-  * If the synchronization signal is not observed, make sure that the calbe connected to the National Instruments card is in the correct port of the card (channels 0-15).
-
+ 
   * If the positrack files contain commas instead of dots, change your locale variables on your computer. On recent Fedora, go to language and region in the system settings and set format to english UK.
