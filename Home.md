@@ -104,7 +104,15 @@ When positrack is used with the Intan Evaluation Board, you can sent the ttl pul
 
 When you track, a positrack file is generated. This is a simple text file in which each line correspond the a video frame. The variable saved depends on the type of tracking you are using. Here is the format for the 3 types of tracking.
 
-___
+ONE_WHITE_SPOT
+    1 Time from beginning of tracking process
+    1 Frame number
+    1 x position
+    1 y position
+    
+TWO_WHITE_SPOTS
+RED_GREEN_BLUE_SPOTS
+
 
 
 ## Common problems
