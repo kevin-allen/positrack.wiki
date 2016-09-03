@@ -1,7 +1,7 @@
 # positrack
 
 ## Material
-  - Computer with enough PCI and/or PCIe ports to connect a firewire card and a parallel port card. The computer should run a recent version of Linux operating system (Ubuntu and Fedora have been used in the past).
+  - Computer with enough PCI and/or PCIe ports to connect a firewire card and a parallel port card. The computer should run a recent version of Linux operating system (Ubuntu and Fedora have been used in the past). The processor of the computer should be relatively fast as the position of the LEDs is calculated online. A good graphic card will not hurt either.
   - Firewire 800 card that connects to PCIe port [Conrad 972130-62](http://www.conrad.de/ce/de/product/972130/3-Port-FireWire-400800-PCI-Express-Karte?ref=searchDetail) 60.99 Euro
   - Camera and lens 
     - For infrared tracking, all ordered from [Imaging source](http://www.theimagingsource.com/en_US/).
