@@ -25,11 +25,13 @@
   - Boot the computer
 
 ## Test the camera with coriander
-  - Install a software called coriander
+[coriander](http://damien.douxchamps.net/ieee1394/coriander/) is a freely available program that uses the same library as positrack to access the camera. It is a much better tool to test if the camera is set properly.
+  - Install coriander
     `yum install coriander`
 or 
     `sudo apt-get install coriander`
-  - Start coriander from a terminal and look if you can display a video from the camera. If you can't get the camera to play a video at this point, things are very unlikely to work at a further stage as the tracking software is using the same library to interact with camera.
+  - Start coriander from a terminal by typing `coriander`
+  - Try to start the video from the camera. This normally works. If you can't get the camera to play a video at this point, things are very unlikely to work if you don't solve this problem first.
 Here is a link: http://damien.douxchamps.net/ieee1394/coriander/
 
 
