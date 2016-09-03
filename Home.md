@@ -24,6 +24,7 @@ This is our position tracking system that works with a firewire camera. It calcu
   - Close the computer casing.
   - Connect the camera to the firewire card with the firewire cable.
   - Connect the parallel port cable to the parallel port.
+  - Reconnect all the cables to your computer.
   - Boot the computer
 
 ## Test the camera with coriander
