@@ -90,6 +90,7 @@ The parallel port should appear as /dev/parport0 on linux system. The user of po
 
     sudo usermod -a -G lp username
 
+Log out and log back in and you should have access to /dev/parport0.
 
 ## Start positrack
 
