@@ -83,6 +83,13 @@ A default positrack.config file is located in the directory `~/repo/positract/da
 
     cp ~/repo/positrack/data/positrack.config ~/
 
+
+## Permission to read and write to the parallel port
+
+The parallel port should appear as /dev/parport0 on linux system. The user of positrack needs read and write permission on this file. The best way to do this is to add the group lp to the user of positrack
+    sudo usermod -a -G lp username
+
+
 ## Start positrack
 
 To start positrack, open a terminal and type `positrack`
