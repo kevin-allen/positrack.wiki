@@ -18,6 +18,7 @@ This is our position tracking system that works with a firewire camera. It calcu
   - Parallel port cable [Conrad 972302 - 62](https://www.conrad.de/de/seriell-parallel-verlaengerungskabel-1x-d-sub-stecker-25pol-1x-d-sub-buchse-25pol-450-m-grau-digitus-972302.html) 17.69 Euro
 
 ## Install the hardware
+  - Install Ubuntu or Fedora on the computer and perform and update.
   - Shutdown your computer, unplug all the cables including the power cable from the computer.
   - Put a firewire card into a PCIe or PCI slot. 
   - Put the parallel port into a PCI or PCIe slot.
