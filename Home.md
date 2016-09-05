@@ -113,50 +113,25 @@ To test this, simply connect pin 2 and 25 to an oscilloscope and start tracking 
 
 When positrack is used with the Intan Evaluation Board, you can sent the ttl pulse to the digital input 0 of the board. Make sure the ttl pulses varies from 0 to 3.3 V.
 
+See the `notes` file in the repository for more information on the synchronization test that we ran.
+
 ## Output file
 
-When you track, a positrack file is generated in your home directory. This is a simple text file in which each line correspond the a video frame. The file name is build of the subject name, the date and a trial number. The trial number is incremented automatically each time you stop a tracking process. The extension of the file is `positrack`. The variable saved depends on the type of tracking you are using. Here is the format for the 3 types of tracking.
+When you track, a positrack file is generated in your home directory. This is a simple text file. The first line is a header. Each subsequent line corresponds to a video frame. The file name is build of the subject name, the date and a trial number. The trial number is incremented automatically each time you stop a tracking process. The extension of the file is `positrack`. The variable saved depends on the type of tracking you are using. 
 
-ONE_WHITE_SPOT
+Here is the definition of the names in the header of the files.
 
-1. Time from beginning of tracking process
-1. Frame number
-1. x position
-1. y position
-    
-TWO_WHITE_SPOTS
-
-1. Time from beginning of tracking process
-1. Frame number
-1. x position
-1. y position
-1. Head direction
-1. Number of spots detected
-1. Number of pixels in largest spot
-1. Mean x of largest spot
-1. Mean y of largest spot
-1. Number of pixels in second largest spot
-1. Mean x of second largest spot
-1. Mean y of second largest spot
-
-RED_GREEN_BLUE_SPOTS
-
-1. Time from beginning of tracking process
-1. Frame number
-1. x position
-1. y position
-1. Head direction
-1. Number of spots detected
-1. Number of pixels in red spot
-1. Mean x of red spot
-1. Mean y of red spot
-1. Number of pixels in green spot
-1. Mean x of green spot
-1. Mean y of green spot
-1. Number of pixels in blue spot
-1. Mean x of blue spot
-1. Mean y of blue spot
-
+* no: frame number 
+* capTime: timestamp of the frame from the video camera
+* startProcTime: time at which the frame arrived in RAM and processing started
+* procDuration: duration of the processing for a frame
+* x: x-axis position
+* y: y-axis position
+* hd: head direction
+* nSpots: number of bright spots that were detected
+* nPixSpot: number of pixels in a spot
+* xSpot: x-axis position of a spot
+* ySpot: y-axis position of a spot
 
 ## How much resources is positrack using
 
