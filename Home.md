@@ -133,7 +133,7 @@ Here is the definition of the names in the header of the files.
 * xSpot: x-axis position of a spot
 * ySpot: y-axis position of a spot
 
-## How much resources is positrack using
+## Resources used by positrack
 
 Start a tracking process with positrack. In a second terminal, run `top`. If positrack is using close to 100% of a thread, it might be that your computer is too slow. Make sure that the synchronization is working fine.
 
