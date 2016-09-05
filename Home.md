@@ -179,4 +179,4 @@ If you would like to use the position data to run close loop experiments, one wa
   * If the positrack files contain commas instead of dots, change your locale variables on your computer. On recent Fedora, go to language and region in the system settings and set format to english UK.
 
   * Computer freezing: 
-    * Have you connected an Arduino to the tracking computer without an external power supply?
+    * Check for ground loops if you have several devices connected to the computer.
