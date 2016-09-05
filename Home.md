@@ -114,7 +114,7 @@ When positrack is used with the Intan Evaluation Board, you can sent the ttl pul
 
 ## Output file
 
-When you track, a positrack file is generated. This is a simple text file in which each line correspond the a video frame. The file name is build of the subject name, the date and a trial number. The trial number is incremented automatically each time you stop a tracking process. The extension of the file is `positrack`. The variable saved depends on the type of tracking you are using. Here is the format for the 3 types of tracking.
+When you track, a positrack file is generated in your home directory. This is a simple text file in which each line correspond the a video frame. The file name is build of the subject name, the date and a trial number. The trial number is incremented automatically each time you stop a tracking process. The extension of the file is `positrack`. The variable saved depends on the type of tracking you are using. Here is the format for the 3 types of tracking.
 
 ONE_WHITE_SPOT
 
