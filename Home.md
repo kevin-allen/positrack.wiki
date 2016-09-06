@@ -1,6 +1,6 @@
 # positrack
 
-This is our position tracking system that works with a firewire camera. It calculates the position and head direction of an animal online and saves these data into a text file.
+This is our position tracking system that works with a firewire camera. It calculates the position and head direction of an animal online and saves these data into a text file. It is commonly used in combination with [ktan](https://github.com/kevin-allen/ktan), our recording software.
 
 ## Material
   - Computer with enough PCI and/or PCIe ports to connect a firewire card and a parallel port card. The computer should run a recent version of Linux operating system (Ubuntu and Fedora have been used in the past). The processor of the computer should be relatively fast as the position of the LEDs is calculated online. A good graphic card will not hurt either.
