@@ -52,6 +52,8 @@ If you are using Ubuntu
 
     sudo apt-get install libgtk2.0-dev
     sudo apt-get install libgstreamer1.0-dev
+    sudo apt-get install libgstreamermm-1.0-dev
+    sudo apt-get libgstreamer-plugins-base1.0-dev
     sudo apt-get install libdc1394-22-dev
 
 ## Download positrack
