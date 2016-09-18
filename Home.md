@@ -51,7 +51,7 @@ If you are using Fedora
 If you are using Ubuntu
 
     sudo apt-get install libgtk2.0-dev
-    sudo apt-get install gstreamer1.0*
+    sudo apt-get install libgstreamer1.0-dev
     sudo apt-get install libdc1394-22-dev
 
 ## Download positrack
