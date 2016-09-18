@@ -143,6 +143,19 @@ Start a tracking process with positrack. In a second terminal, run `top`. If pos
 
 If you would like to use the position data to run close loop experiments, one way to do this is to write a separate program that access positrack shared memory. The shared memory contains the last 100 position data. We use this approach to avoid making the positrack software too complex. The source code of a simple example is in `~/repo/positrack/src/read_shared_memory_example.cpp`
 
+## positrackStartStop
+
+You can start and stop positrack from the terminal using an other c program called positrackStartStop
+
+In terminal 1
+    
+    positrack
+
+In terminal 2
+
+    positrackStartStop start_tracking
+    positrackStartStop stop_tracking 
+
 ## Common problems
   * If the video is not working, make sure that you have the correct permission for the file /dev/fw0.
 
