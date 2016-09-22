@@ -8,7 +8,7 @@ or
   - Try to start the video from the camera. This normally works. If you can't get the camera to play a video at this point, things are very unlikely to work if you don't solve this problem first.
 Here is a link: http://damien.douxchamps.net/ieee1394/coriander/
 
-If you have a color camera, you need to use a bayer method to get the color. This is done in coriander by going in Services/Receive/Options. Set it to "Nearest"
+If you have a color camera, you need to use a bayer method to get the color. This is done in coriander by going in Services/Receive/Options. Set it to "Nearest".
 
 
 # Download some libraries for positrack
