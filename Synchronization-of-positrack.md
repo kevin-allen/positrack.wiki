@@ -63,4 +63,4 @@ This was done with positrack using the parallel port.
 
   * Real-time analysis is delayed by approximately 34 to 60 ms.
   * When this is an important factor, use high sampling rate to minimize the delay.
-  * For off-line analysis, use the time of the raising phase of ttl (frame in RAM) and subtract the difference between time in RAM and frame timestamp: `frame time = time ttl in ram - timestamp frame`.
+  * For off-line analysis, use the time of the raising phase of ttl (frame in RAM) and subtract the difference between time in RAM and frame timestamp: `frame time = time ttl in ram - (timestamp in Ram - timestamp of frame capture)`. You get the `time ttl in ram` from the up phase of ttl pulses in .dat files. The timestamp in Ram and timestamp of frame capture can be found in the .positrack file
