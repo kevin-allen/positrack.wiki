@@ -57,7 +57,7 @@ This was done with positrack using the parallel port.
 
    * Output positrack file is same length as the number of ttl pusles indicating start of frame processing.
    * Difference between frame timestamp and start frame processing is around 20 ms, the exact value is saved in the positrack file.
-    * The delay between the led turn on and the led detected is between 34 and 60 ms. This delay is explained by the processing time of each frame (10-23 ms) and the delay between frame timestamp and the reception of frame in RAM (20-21 ms). The remaining ms are most likely due to capture time (4-20 ms). 
+   * The delay between the led turn on and the led detected is between 34 and 60 ms. This delay is explained by the processing time of each frame (10-23 ms) and the delay between frame timestamp and the reception of frame in RAM (20-21 ms). The remaining ms are most likely due to capture time (4-20 ms). 
 
 ### Conclusion:  
 
