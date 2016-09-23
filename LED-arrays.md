@@ -25,7 +25,7 @@ With the above LEDs, here is what I use as resistors:
   * Red: 270 Ohm
   * Green: 3.3 kOhm
 
-
+[[images/led_testing.jpg]]
 
 
 
