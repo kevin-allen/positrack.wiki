@@ -2,7 +2,30 @@
 
 positrack was developed to track bright LEDs on a very dark background. You might have to dim the room light to do so or change the shutter speed of the camera. You can modify some settings of the camera with `coriander`. The best is to have a black background.
 
+If your LEDs are too bright, you might have to deal with some reflection on the walls of the environment.
+
 
 # LED array for tracking
 
 positrack is tracking small led arrays. It can track a single bright LED, an array with a large and small bright LEDs or an array containing a red, blue and green array.
+
+## red-blue-green array
+
+### Materials
+  * LED 3.0 mm, blau (Kingbright) [Farnel, 2373492](http://de.farnell.com/kingbright/l-10934vbc-ds-d/led-3mm-blau-4000mcd-470nm/dp/2373492?ost=2373492&selectedCategoryId=&categoryNameResp=Alle%2BKategorien&searchView=table&iscrfnonsku=false) 0.35 Euro
+  * LED 3.0 mm, rot (Kingbright) [Farnel, 2314281] (http://de.farnell.com/kingbright/l-7104src-j4/led-3mm-extrahell-rot-1-5cd-640nm/dp/2314281?ost=2314281&selectedCategoryId=&categoryNameResp=Alle%2BKategorien&searchView=table&iscrfnonsku=false) 0.25 Euro
+  * LED 3.0 mm, gruen (Kingbright) [Farnel, 2080004] (http://de.farnell.com/kingbright/l-7104zgc-g/led-3mm-gr-n-ultra-bright/dp/2080004?ost=2080004&selectedCategoryId=&categoryNameResp=Alle%2BKategorien&searchView=table&iscrfnonsku=false) 0.81 Euro
+  * A set of resistors.
+
+### Find the right resistors for your circuit.
+You can use the power from the Intan amplifier to power the LED array. It has 3.3 V. I connect the LED in a parallel circuit, so I can use different resistors for each LED to control the light intensity. For testing, build the circuit on a bread board using a power supply.
+
+With the above LEDs, here is what I use as resistors:
+  * Blue: 1.5 kOhm
+  * Red: 270 Ohm
+  * Green: 3.3 kOhm
+
+
+
+
+
