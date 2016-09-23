@@ -27,5 +27,14 @@ With the above LEDs, here is what I use as resistors:
 
 [[images/led_testing.jpg]]
 
+### Build the frame to hold the LEDs.
 The LEDs should be like a triangle. The red LED should be on the right side, the blue LED on the left side and the green LED at the back.
+
+Use the aluminium arms of the LEDs or of the resistor. I solder them in a straight line for about 15 cm. Then I bend them in the desired shape. I add a thin layer of Epoxy glue to the frame.
+
+Use a 6 pin millmax connector (female to male), I cut the 6 male pins, short circuit as two rows of 3 pins (will be the positive and negative pole for power).  
+
+Glue the millmax connector, LEDs and resistor at the right position on the frame.
+
+Connect the circuit for each LED with fine insulated copper wire. Something like: `Plus -> resistor -> led -> Negative`
 
