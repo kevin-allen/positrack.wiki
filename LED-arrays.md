@@ -36,5 +36,5 @@ Use a 6 pin millmax connector (female to male), I cut the 6 male pins, short cir
 
 Glue the millmax connector, LEDs and resistor at the right position on the frame.
 
-Connect the circuit for each LED with fine insulated copper wire. Something like: `Plus -> resistor -> led -> Negative`
+Connect the circuit for each LED with fine insulated copper wire. Something like: `Plus -> resistor -> led -> Negative` LEDs have positive and negative poles, so you need to make sure they have the correct orientation in the circuit.
 
