@@ -27,5 +27,5 @@ With the above LEDs, here is what I use as resistors:
 
 [[images/led_testing.jpg]]
 
-
+The LEDs should be like a triangle. The red LED should be on the right side, the blue LED on the left side and the green LED at the back.
 
