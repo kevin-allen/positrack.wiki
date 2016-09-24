@@ -38,3 +38,6 @@ Glue the millmax connector, LEDs and resistor at the right position on the frame
 
 Connect the circuit for each LED with fine insulated copper wire. Something like: `Plus -> resistor -> led -> Negative` LEDs have positive and negative poles, so you need to make sure they have the correct orientation in the circuit.
 
+Here is how it looks.
+[[images/led_array.jpg]]
+
