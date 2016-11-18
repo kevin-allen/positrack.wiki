@@ -10,7 +10,7 @@
       - [DFK 23FM021](http://www.theimagingsource.com/en_US/products/cameras/firewire-cmos-ccd-color/dfk23fm021/) 349,00 Euro
       - Ricoh 6 mm 1:1.4 C 1/2" M30.5 lens (H614-MQ(KP)), order from Imaging source, 159 Euro
   - Firewire 800 Camera cable 3 meter [Conrad 1082553-62](http://www.conrad.de/ce/de/product/1082553/FireWire-Anschlusskabel-1x-Firewire-800-Stecker-9pol-1x-Firewire-800-Stecker-9pol-3-m-Transparent-Delock?ref=searchDetail) 16.29 Euro
-  - Parallel port that connect to PCI ports [Conrad 1308103 - 62 ](https://www.conrad.de/de/1-port-serielle-steckkarte-pci-manhattan-1308103.html) 14.99 Euro (So far, we were not successful at using cards connected to the PCIe)
+  - Parallel port that connect to PCI ports [Conrad 1308103 - 62 ](https://www.conrad.de/de/1-port-serielle-steckkarte-pci-manhattan-1308103.html) 14.99 Euro (we were not successful at using parallel port cards connected to the PCIe)
   - Parallel port cable [Conrad 972302 - 62](https://www.conrad.de/de/seriell-parallel-verlaengerungskabel-1x-d-sub-stecker-25pol-1x-d-sub-buchse-25pol-450-m-grau-digitus-972302.html) 17.69 Euro
 
 # Install the hardware
