@@ -3,7 +3,7 @@ When the synchronization is set to PARALLEL_PORT in the ~/positrack.conf file, t
 
 To test this, simply connect pin 2 and 25 to an oscilloscope and start tracking with positrack. You should see ttl pulses.
 
-When positrack is used with the Intan Evaluation Board, you can sent the ttl pulse to the digital input 0 of the board. Make sure the ttl pulses varies from 0 to 3.3 V.
+When positrack is used with the Intan Evaluation Board, you can sent the ttl pulse to the digital input 0 of the board. The maximum voltage of the Intan Evaluation Board is 3.3 V, and the high voltage of the ttl pulse from the parallel port can vary depending on hardware. Make sure you are not sending a high voltage above 3.3 to the Intan Board. If the voltage from parallel port is higher than 3.3 V, just build a small circuit with 2 resistors to reduce the voltage below 3.3 V.
 
 See the `notes` file in the repository for more information on the synchronization test that we ran.
 
