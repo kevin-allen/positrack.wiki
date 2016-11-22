@@ -18,7 +18,7 @@ Alternatively, parallel port that connect to PCI ports [Conrad 1308103 - 62 ](ht
   - Install Ubuntu or Fedora on the computer and perform and update.
   - Shutdown your computer, unplug all the cables including the power cable from the computer.
   - Put a firewire card into a PCIe or PCI slot. 
-  - Put the parallel port into a PCI slot.
+  - Put the parallel port into a PCIe or PCI slot.
   - Close the computer casing.
   - Connect the camera to the firewire card with the firewire cable.
   - Connect the parallel port cable to the parallel port.
