@@ -3,11 +3,12 @@
 
 `chown username /dev/fw0`
     
-  * If the using the parallel port for synchronization, make sure that you have the correct permission for the file /dev/parport0. You can try this. 
+  * If the synchronization with the parallel port does not work, make sure that /dev/parport0 exists and also that it has the correct permission. You can try this to set the right permission, changing username by your user name.
 
 `chown username /dev/parport0`
 
- 
+  * If there is no /dev/parport0. This suggests that the parallel port card was not automatically detected. Without the /dev/parport0 file, there is no synchronization possible.
+
   * If the positrack files contain commas instead of dots, change your locale variables on your computer. On recent Fedora, go to language and region in the system settings and set format to english UK.
 
   * Computer freezing: 
