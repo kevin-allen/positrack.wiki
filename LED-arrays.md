@@ -20,10 +20,10 @@ positrack is tracking small led arrays. It can track a single bright LED, an arr
 ### Find the right resistors for your circuit.
 You can use the power from the Intan amplifier to power the LED array. It has 3.3 V. I connect the LED in a parallel circuit, so I can use different resistors for each LED to control the light intensity. For testing, build the circuit on a bread board using a power supply.
 
-With the above LEDs, here is what I use as resistors:
-  * Blue: 1.5 kOhm
-  * Red: 270 Ohm
-  * Green: 3.3 kOhm
+With the above LEDs, here is a possible combination of resistors:
+  * Blue: 12 kOhm
+  * Red: 4.7 kOhm
+  * Green: 33 kOhm
 
 [[images/led_testing.jpg]]
 
