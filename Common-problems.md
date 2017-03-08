@@ -9,6 +9,9 @@
 
   * If there is no /dev/parport0. This suggests that the parallel port card was not automatically detected. Without the /dev/parport0 file, there is no synchronization possible.
 
+  * If there is a /dev/parport0 and a /dev/parport1, it might be that you should use parport1 instead of 0. To do this, change the line  `#define PARALLELPORTFILE "/dev/parport0"` in the file main.h located in the src directory. Then make and make install.
+
+
   * If the positrack files contain commas instead of dots, change your locale variables on your computer. On recent Fedora, go to language and region in the system settings and set format to english UK.
 
   * Computer freezing: 
