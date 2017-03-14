@@ -16,3 +16,8 @@
 
   * Computer freezing: 
     * Check for ground loops if you have several devices connected to the computer.
+
+
+  * The tracking does not stop immediately when you stop it.
+    * Check that the definition of INTERVAL_BETWEEN_TRACKING_CALLS_MS is 20 in main.h. You will have to make and make install after changing this.
+    #define INTERVAL_BETWEEN_TRACKING_CALLS_MS 20
