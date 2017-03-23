@@ -1,7 +1,7 @@
 1.[Home](https://github.com/kevin-allen/positrack/wiki)
 + [Materials](https://github.com/kevin-allen/positrack/wiki/Materials)
 + [Software installation](https://github.com/kevin-allen/positrack/wiki/Software-installation)
-+ [Output file](https://github.com/kevin-allen/positrack/wiki/Output file)
++ [Output file](https://github.com/kevin-allen/positrack/wiki/Output-file)
 + [Synchronization of positrack](https://github.com/kevin-allen/positrack/wiki/Synchronization-of-positrack)
 + [LED arrays](https://github.com/kevin-allen/positrack/wiki/LED-arrays)
 + [Automatize positrack](https://github.com/kevin-allen/positrack/wiki/Automatize-positrack)
