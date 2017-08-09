@@ -4,11 +4,11 @@
   - Camera and lens 
     - For infrared tracking, all ordered from [Imaging source](http://www.theimagingsource.com/en_US/).
       - [DMK 23FM021](http://www.theimagingsource.com/en_US/products/cameras/firewire-cmos-ccd-mono/dmk23fm021) 349,00 Euro
-      - [RICOH FL-HC0614-2M, 6mm F/1.4 2MEGA](http://www.ricoh.com/fa_security/lens/2m/) 159 Euro
+      - [RICOH FL-HC0614-2M, 6mm F/1.4 2MEGA](http://www.ricoh.com/fa_security/lens/2m/) order from Imaging source, 159 Euro
       - Infrared filter (dark red), Schneider industrial quality, thread M30,5x0,5     91 Euro
     - For color tracking, all ordered from Imaging source
       - [DFK 23FM021](http://www.theimagingsource.com/en_US/products/cameras/firewire-cmos-ccd-color/dfk23fm021/) 349,00 Euro
-      - Ricoh 6 mm 1:1.4 C 1/2" M30.5 lens (H614-MQ(KP)), order from Imaging source, 159 Euro
+      - [RICOH FL-HC0614-2M, 6mm F/1.4 2MEGA](http://www.ricoh.com/fa_security/lens/2m/) order from Imaging source, 159 Euro
   - Firewire 800 Camera cable 3 meter [Conrad 1082553-62](http://www.conrad.de/ce/de/product/1082553/FireWire-Anschlusskabel-1x-Firewire-800-Stecker-9pol-1x-Firewire-800-Stecker-9pol-3-m-Transparent-Delock?ref=searchDetail) 16.29 Euro
   - Parallel port card to connect to the PCIe port. [StarTech PCI express Parallel Adapter Card](https://www.amazon.de/StarTech-com-PEX1P-Express-Profile-Parallel/dp/B00SL67U0S/ref=sr_1_1?ie=UTF8&qid=1479823723&sr=8-1&keywords=startech+1+port+PCI+express+parallel+adapter+card). 35 Euro. This card output ttl pulses 3.5 V and works with the OXPCIe952 chip. Not all PCIe parallel port cards will work so you might want to stick to this one.
 Alternatively, parallel port that connect to PCI ports [Conrad 972207 - 62 ](https://www.conrad.de/de/1-port-parallele-steckkarte-pci-972207.html) 25.99 Euro. This output ttl pulses of 5 V.
