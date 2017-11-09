@@ -9,7 +9,23 @@ If your LEDs are too bright, you might have to deal with some reflection on the 
 
 positrack is tracking small led arrays. It can track a single bright LED, an array with a large and small bright LEDs or an array containing a red, blue and green array.
 
-## red-blue-green array
+## red-blue-green array with printed circuit board
+
+We are now using small PCB to build our LED arrays. We designed them with Eagle.
+### Materials
+  * Printed circuit board
+  * Surface mount resistors. (Multicomp Widerstands-kit SMD 1%, from Farnel, item number: 9333673, 167 Euro)
+  * Red LED SMD Kingbright 	Farnel	2099245	50 for 5 Euro
+  * Green LED SMD Kingbright 	Farnel 	2099247 50 for 5 Euro
+  * Blue LED SMD Kingbright 	Farnel 	2217982 50 for 5 Euro
+  * Reword Station	RS Components 	124-4133 1 for 140 Euro
+  * Multicore loctite RP15 Loetpaste 25 ml RS Components 226-170 1 for 28 Euro
+ 
+
+  
+
+
+## red-blue-green array without printed circuit board
 
 ### Materials
   * LED 3.0 mm, blau (Kingbright) [Farnel, 2373492](http://de.farnell.com/kingbright/l-10934vbc-ds-d/led-3mm-blau-4000mcd-470nm/dp/2373492?ost=2373492&selectedCategoryId=&categoryNameResp=Alle%2BKategorien&searchView=table&iscrfnonsku=false) 0.35 Euro
