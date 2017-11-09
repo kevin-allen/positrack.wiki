@@ -18,10 +18,15 @@ We are now using small PCB to build our LED arrays. We designed them with Eagle.
   * Red LED SMD Kingbright 	Farnel	2099245	50 for 5 Euro
   * Green LED SMD Kingbright 	Farnel 	2099247 50 for 5 Euro
   * Blue LED SMD Kingbright 	Farnel 	2217982 50 for 5 Euro
-  * Reword Station	RS Components 	124-4133 1 for 140 Euro
+  * Rework Station	RS Components 	124-4133 1 for 140 Euro
   * Multicore loctite RP15 Loetpaste 25 ml RS Components 226-170 1 for 28 Euro
- 
 
+The printed circuit board we designed is shown below.
+[[images/led_array_pcb_raw.jpg]]
+We use a rework station and soldering paste to solder the LEDs and resistors to the PCB. Below is a picture of the array attached to an Intan Technology board.
+[[images/led_array_pcb_attached.jpg]]
+This is how it should look like in the camera field (colorful spots on a black background).
+[[images/led_array_pcb_black.jpg]]
   
 
 
