@@ -11,7 +11,8 @@ positrack is tracking small led arrays. It can track a single bright LED, an arr
 
 ## red-blue-green array with printed circuit board
 
-We are now using small PCB to build our LED arrays. We designed them with Eagle.
+We are now using small PCBs to build our LED arrays. We designed them with Eagle.
+
 ### Materials
   * Printed circuit board
   * Surface mount resistors. (Multicomp Widerstands-kit SMD 1%, from Farnel, item number: 9333673, 167 Euro)
