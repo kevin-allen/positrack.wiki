@@ -6,5 +6,6 @@
 + [LED arrays](https://github.com/kevin-allen/positrack/wiki/LED-arrays)
 + [Automatize positrack](https://github.com/kevin-allen/positrack/wiki/Automatize-positrack)
 + [Online access to position data](https://github.com/kevin-allen/positrack/wiki/Online-access-to-position-data)
++ [Coordinate system](https://github.com/kevin-allen/positrack/wiki/Coordinate-system)
 + [Common problems](https://github.com/kevin-allen/positrack/wiki/Common-problems)
 
