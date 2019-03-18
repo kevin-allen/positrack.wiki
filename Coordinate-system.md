@@ -15,7 +15,7 @@ Which is
 heading(small_spot_x - large_spot_x, small_spot_y - large_spot_y)
 </code>
 
-This results in this coordinate system:
+The heading function returns the angle of the vector relative to the vector (1,0), but given the order of the spots in the function call, the resulting coordinate system is as follows:
 
 * East = 180
 * North = 90
