@@ -3,6 +3,9 @@
 The x and y coordinates in positrack are different than in most software. The 0,0 coordinate is located at the top-left of the video. This means that as the animal travels south, the values on the y-axis increase.
 
 #### Two white spots
+
+These LED arrays have a large spot in front of the head and a small spot at the back.
+
 The head direction is calculated with the heading function.
 
 <code>
