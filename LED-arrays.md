@@ -24,11 +24,13 @@ We are now using small PCBs to build our LED arrays. We designed them with Eagle
 
 The printed circuit board we designed is shown below.
 [[images/led_array_pcb_raw.jpg]]
-We use a rework station and soldering paste to solder the LEDs and resistors to the PCB. Below is a picture of the array attached to an Intan Technology board.
+We use a rework station and soldering paste to solder the LEDs and resistors to the PCB. 
+Use 330 (red and green) and 2200 (blue) ohm resistors.
+Below is a picture of the array attached to an Intan Technology board.
 [[images/led_array_pcb_attached.jpg]]
 This is how it should look like in the camera field (colorful spots on a black background).
 [[images/led_array_pcb_black.jpg]]
-Use 330 (red and green) and 2200 (blue) ohm resistors.
+
 
 
 ## red-blue-green array without printed circuit board
