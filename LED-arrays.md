@@ -28,7 +28,7 @@ We use a rework station and soldering paste to solder the LEDs and resistors to 
 [[images/led_array_pcb_attached.jpg]]
 This is how it should look like in the camera field (colorful spots on a black background).
 [[images/led_array_pcb_black.jpg]]
-  
+Use 330 (red and green) and 2200 (blue) ohm resistors.
 
 
 ## red-blue-green array without printed circuit board
